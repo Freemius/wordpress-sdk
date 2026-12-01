@@ -457,7 +457,7 @@
 
             unset( $users[ $user_id ] );
 
-            self::$_accounts->set_option( 'users', $users, $store );
+            Freemius::get_accounts()->set_option( 'users', $users, $store );
 
             return $user_id;
         }
