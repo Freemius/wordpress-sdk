@@ -523,7 +523,7 @@
 
                     var label       = getOptInLabel( ! isTrackingAllowed ),
                         href        = ( isTrackingAllowed || isRegistered ) ? '' : reconnectUrl,
-                        $actionLink = $( '<a id="fs_theme_opt_in_out" href="' + encodeURI( href ) + '" class="button">' + label + '</a>' );
+                        $actionLink = $( '<a id="fs_theme_opt_in_out" href="' + encodeURI( href ) + '" class="button button-compact">' + label + '</a>' );
 
                     $( '.theme-wrap .theme-actions .active-theme' ).append( $actionLink );
 
